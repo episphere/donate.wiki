@@ -1,3 +1,3 @@
 # epiDonate SDK documentation
 
-Minimum token-based web-stack infrastructure (server-side, nodejs, FaaS) for data donation. This minimalist implementation seeks to abstract our efforts designing and implementing [DCEG Connect](https://dceg.cancer.gov/research/who-we-study/cohorts/connect)'s core API ecosystem. 
+Minimum token-based web-stack infrastructure (server-side, nodejs, FaaS) for data donation. This minimalist implementation seeks to abstract our efforts designing and implementing <a href="https://dceg.cancer.gov/research/who-we-study/cohorts/connect" target="_blank">DCEG Connect for Cancer Prevention Study</a>'s core <a href="https://github.com/episphere/connect" target="_blank">API ecosystem</a>. 
