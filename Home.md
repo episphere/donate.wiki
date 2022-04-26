@@ -16,6 +16,8 @@ export {get,post,makeTokens,getParms,newToken,setUrl,setOauth,getOauth}
 
 Three of them, ```getParms```, ```setUrl``` and ```makeTokens``` are client-side utilities, while the remainder 5 methods, ```get```, ```post``` ,```newToken``` , ```setOauth```, and ```getOauth``` mediate calls to the API service.
 
+In the reference implementation, these methods are imported by the standard script tag loading mechanism by [donation.js](https://github.com/episphere/donate/blob/main/donation.js) which automatically assigns them to a ```dona``` SDK object. This way developers have the choice of making the most of ES6 modules and the control of the SDK object name, or the convenience of straightforward script tag loading into their own web application.
+
 ## Workflow
 
 The typical donation workflow starts with an invitation token being sent to a perspective donnor. What ensues is a state automata where agents with one of two roles, admin and user, orchestrate the contents of JSON files. A manuscript is under preparation with a detailed discussion so this diagram will have to do for now:
