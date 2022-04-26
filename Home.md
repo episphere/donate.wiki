@@ -4,7 +4,7 @@ Minimum token-based web-stack infrastructure (server-side, nodejs, FaaS) for dat
 
 ## Implementation
 
-The server itself is coded in a single file, [server.js](https://github.com/episphere/donate/blob/main/server.js), with a nodejs package.json configuration for starting it as [npm start](https://github.com/episphere/donate/blob/main/main.sh). This server has a single dependency on [node-fetch](https://www.npmjs.com/package/node-fetch) to account for FaaS environments not yet including a native nodejs [*fetch*](https://blog.logrocket.com/fetch-api-node-js).
+The server itself is coded in a single file, [server.js](https://github.com/episphere/donate/blob/main/server.js), with a nodejs package.json configuration for starting it as [npm start](https://github.com/episphere/donate/blob/main/main.sh). This server has a single dependency on [node-fetch](https://www.npmjs.com/package/node-fetch) to account for FaaS environments not yet supporting native nodejs [*fetch*](https://blog.logrocket.com/fetch-api-node-js).
 
 ## SDK
 
@@ -15,4 +15,12 @@ export {get,post,makeTokens,getParms,newToken,setUrl,setOauth,getOauth}
 ```
 
 Three of them, ```getParms```, ```setUrl``` and ```makeTokens``` are client-side utilities, while the remainder 5 methods, ```get```, ```post``` ,```newToken``` , ```setOauth```, and ```getOauth``` mediate calls to the API service.
+
+## Workflow
+
+The typical donation workflow starts with an invitation token being sent to a perspective donnor. What ensues is a state automata where agents with one of two roles, admin and user, orchestrate the contents of JSON files. A manuscript is under preparation with a detailed discussion so this diagram will have to do for now:
+
+![workflow](https://user-images.githubusercontent.com/204769/165358449-882de773-374f-4581-95e4-c2e5bdbdaef2.png)
+
+
 
