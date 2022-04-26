@@ -16,4 +16,5 @@ This could, for example, be reset to https://epidonate.jonasalmeida.repl.co by d
 dona.setUrl("https://epidonate.jonasalmeida.repl.co")
 ```
 The value of the epiDonate service can then be verified by using the same command without an input argument.
-### example
+### Example
+...
