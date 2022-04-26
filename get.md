@@ -5,3 +5,5 @@ To retrieve JSON file associated with a user token
 ```javascript
 dona.get(`<token>`)
 ```
+### Example
+...
