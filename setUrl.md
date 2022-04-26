@@ -7,5 +7,13 @@ Testing SDK directly from https://episphere.github.io/donate, where methods.js i
 dona.setUrl()
 ```
 ### Discussion
-By default, serviceUrl is set for a local service at http://localhost:3000. This could, for example be reset to ```https://epidonate.jonasalmeida.repl.co```.
+By default, serviceUrl is set for a local service at http://localhost:3000, as can be verified by checking:
+```javascript
+dona.setUrl()
+```
+This could, for example, be reset to https://epidonate.jonasalmeida.repl.co by doing
+```javascript
+dona.setUrl("https://epidonate.jonasalmeida.repl.co")
+```
+The value of the epiDonate service can then be verified by using the same command without an input argument.
 ### example
