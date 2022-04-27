@@ -19,7 +19,8 @@ JSON.parse(await dona.get(`iFb2MoVF9wyxKLWeb7avxRwzdDugjY6x`))
 ```
 that is, note that ... *To GET data you have to [POST it first]()*.
 
-...
+#### Admin harvest
+If the ```<token>``` is for an administrator, ```.get``` will perform an admin harvest with the list of ```*.json``` files. This is how administrators know about donors. The harvest does not include reads of other file types, such as ```tokens.txt``` or ```admin.txt```. 
 
 ### Example
 ...
