@@ -5,5 +5,9 @@ To retrieve JSON file associated with a user token
 ```javascript
 dona.get(`<token>`)
 ```
+### Discussion
+If the ```<token>``` is valid you'll get a response like
+...
+
 ### Example
 ...
