@@ -6,7 +6,19 @@ To retrieve JSON file associated with a user token
 dona.get(`<token>`)
 ```
 ### Discussion
-If the ```<token>``` is valid you'll get a response like
+If the ```<token>``` is valid, say 
+```javascript
+JSON.parse(await dona.get(`iFb2MoVF9wyxKLWeb7avxRwzdDugjY6x`))
+```
+ you'll get a response like
+```javascript
+{
+   error: "Error: ENOENT: no such file or directory, open 'data/iFb2MoVF9wyxKLWeb7avxRwzdDugjY6x.json'",
+   msg: 'A valid token was provided, but with no data assoc…ed with it. To GET data you have to POST it first'
+}
+```
+that is, note that ... *To GET data you have to [POST it first]()*.
+
 ...
 
 ### Example
