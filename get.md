@@ -17,7 +17,7 @@ JSON.parse(await dona.get(`iFb2MoVF9wyxKLWeb7avxRwzdDugjY6x`))
    msg: 'A valid token was provided, but with no data assoc…ed with it. To GET data you have to POST it first'
 }
 ```
-that is, note that ... *To GET data you have to [POST it first]()*.
+that is, note that ... *To GET data you have to [POST it first](https://github.com/episphere/donate/wiki/post)*.
 
 #### Admin harvest
 If the ```<token>``` is for an administrator, ```.get``` will perform an admin harvest with the list of ```*.json``` files. This is how administrators know about donors. The harvest does not include reads of other file types, such as ```tokens.txt``` or ```admin.txt```. 
