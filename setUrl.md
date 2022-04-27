@@ -15,6 +15,12 @@ This could, for example, be reset to https://epidonate.jonasalmeida.repl.co by d
 ```javascript
 dona.setUrl("https://epidonate.jonasalmeida.repl.co")
 ```
-The value of the epiDonate service can then be verified by using the same command without an input argument.
+The URL of the epiDonate service can then be verified by using the same command without an input argument.
+
 ### Example
+There is a public clone of epidonate at  https://donate-1--jonasalmeida.repl.co, let's give it a try
+```javascript
+ dona.setUrl("https://donate-1--jonasalmeida.repl.co")
+```
+
 ...
