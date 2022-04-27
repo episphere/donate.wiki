@@ -1,1 +1,4 @@
 ### Purpose
+### Syntax
+### Discussion
+### Example
