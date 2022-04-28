@@ -23,5 +23,5 @@ There is a [public clone of epiDonate](https://replit.com/@jonasalmeida/donate-1
  dona.setUrl("https://donate-1--jonasalmeida.repl.co")
 ```
 
-[![](https://img.youtube.com/vi/Wysy_tLuVY4/0.jpg)](https://youtu.be/Wysy_tLuVY4)
+[![](https://img.youtube.com/vi/5qd_yFpTkHc/0.jpg)](https://youtu.be/5qd_yFpTkHc)
 ...
