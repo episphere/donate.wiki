@@ -24,5 +24,12 @@ The typical donation workflow starts with an invitation token being sent to a pe
 
 ![workflow](https://user-images.githubusercontent.com/204769/165358449-882de773-374f-4581-95e4-c2e5bdbdaef2.png)
 
+# Tutorial
 
+Each SDK method has an entry in this documentation, with an example section at the end. This section includes a video recorded while setting and using epiDonate in a cloud environment. As a result, a comprehensive tutorial can be assembled by inspecting the documentation and screen casts in this order:
+
+- [.setUrl](https://github.com/episphere/donate/wiki/setUrl)
+- [.get](https://github.com/episphere/donate/wiki/get)
+- [.post](https://github.com/episphere/donate/wiki/post)
+- ...
 
