@@ -18,7 +18,7 @@ dona.setUrl("https://epidonate.jonasalmeida.repl.co")
 The URL of the epiDonate service can then be verified by using the same command without an input argument.
 
 ### Example
-There is a [public deployment of epiDonate](https://replit.com/@jonasalmeida/donate) (click to make sure it is running and keep an eye on the Files tab to the top). This deployment exposes all the files for public inspection, in order to make the inner workings of epidonate clear. Let's give it a try
+There is a [public deployment of epiDonate](https://replit.com/@jonasalmeida/donate) that exposes all the files to public inspection, in order to make the inner workings of epidonate clear. Note further below YouTube video recorded while deploying that public instance of epiDonate in a Cloud environment. Let's give it a try
 ```javascript
  dona.setUrl("https://donate.jonasalmeida.repl.co")
 ```
