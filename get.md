@@ -27,4 +27,6 @@ Using get as a donor and as admin. The former posts and gets data, the latter ca
 
 [![](https://img.youtube.com/vi/ojKQmVPIN6c/0.jpg)](https://youtu.be/ojKQmVPIN6c)
 
+In the next video, about the ```.post```, we'll also cover how the donation can be locked or exposed with a readWrite field included with the data posted.
+
 ...
