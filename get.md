@@ -23,4 +23,7 @@ that is, note that ... *To GET data you have to [POST it first](https://github.c
 If the ```<token>``` is for an administrator, ```.get``` will perform an admin harvest with the list of ```*.json``` files. This is how administrators know about donors. The harvest does not include reads of other file types, such as ```tokens.txt``` or ```admin.txt```. If the admin token was used to post first, say ```.post("<adminToken>",{lastPostedAt:Date()})```, then the contents are stored in a ```<adminToken>.admin``` file, which will be included in the harvest as ```.data```. Note using admin tokens to create ```.admin``` files does not expose them to other administrators because the file names harvested are only those with the ```.json``` sufix. This example is discussed in the webcast below.
 
 ### Example
+Using get as a donor and as admin. The former posts and gets data, the latter can also be used to harvest the list of ```.json``` files with the donations.
+[![](https://img.youtube.com/vi/5qd_yFpTkHc/0.jpg)](https://youtu.be/5qd_yFpTkHc)
+
 ...
