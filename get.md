@@ -20,7 +20,7 @@ JSON.parse(await dona.get(`iFb2MoVF9wyxKLWeb7avxRwzdDugjY6x`))
 that is, note that ... *To GET data you have to [POST it first](https://github.com/episphere/donate/wiki/post)*.
 
 #### Admin harvest
-If the ```<token>``` is for an administrator, ```.get``` will perform an admin harvest with the list of ```*.json``` files. This is how administrators know about donors. The harvest does not include reads of other file types, such as ```tokens.txt``` or ```admin.txt```. 
+If the ```<token>``` is for an administrator, ```.get``` will perform an admin harvest with the list of ```*.json``` files. This is how administrators know about donors. The harvest does not include reads of other file types, such as ```tokens.txt``` or ```admin.txt```. If the admin token was used to post first, say ```.post("<adminToken>",{lastPostedAt:Date()})```, then the contents of the ```<adminToken>.json``` will be included in the harvest as ```.data```. Note using admin tokens to create ```.json``` files is not always a good idea as the tokens are revealed to other administrators' own admin harvests. This example is discussed in the webcast below.
 
 ### Example
 ...
