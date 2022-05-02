@@ -1,0 +1,1 @@
+See [Tutorial section](https://github.com/episphere/donate/wiki#tutorial) in the Home page.
