@@ -15,7 +15,7 @@ dona.post("<donorToken>",x)
 ```
 so reading it back will be straight forward
 ```javascript
-y = JSON.parse(await dona.get("<donor"))
+y = JSON.parse(await dona.get("<donorToken>"))
 ```
 let's now change read to ```false```
 ```javascript
