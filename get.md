@@ -10,7 +10,7 @@ If the ```<token>``` is valid, say
 ```javascript
 JSON.parse(await dona.get(`iFb2MoVF9wyxKLWeb7avxRwzdDugjY6x`))
 ```
- you'll get a response like
+ you'll get a response (if the token is valid) like
 ```javascript
 {
    error: "Error: ENOENT: no such file or directory, open 'data/iFb2MoVF9wyxKLWeb7avxRwzdDugjY6x.json'",
