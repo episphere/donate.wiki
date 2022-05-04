@@ -6,11 +6,11 @@ To retrieve JSON file associated with a user token
 dona.get("<token>")
 ```
 ### Discussion
-If the ```<token>``` is valid, say 
+If the ```<token>``` is valid, 
 ```javascript
 JSON.parse(await dona.get(`iFb2MoVF9wyxKLWeb7avxRwzdDugjY6x`))
 ```
- you'll get a response (if the token is valid) like
+ you'll get a response like
 ```javascript
 {
    error: "Error: ENOENT: no such file or directory, open 'data/iFb2MoVF9wyxKLWeb7avxRwzdDugjY6x.json'",
