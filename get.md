@@ -30,6 +30,8 @@ As will be detailed for ```.post``` (also detailed in teh manuscript, Table 1), 
 dona.get("<adminToken>&doc=<donorToken>")
 ```
 
+This pattern is discussed for both ```.get``` and ```.post``` in the [post entry](https://github.com/episphere/donate/wiki/post).
+
 ### Example
 Using get as a donor and as admin. The former posts and gets data, the latter can also be used to harvest the list of ```.json``` files with the donations.
 
