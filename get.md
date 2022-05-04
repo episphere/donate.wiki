@@ -3,7 +3,7 @@ Testing directly from the github repository at https://episphere.github.io/donat
 To retrieve JSON file associated with a user token
 ### Syntax
 ```javascript
-dona.get(`<token>`)
+dona.get("<token>")
 ```
 ### Discussion
 If the ```<token>``` is valid, say 
