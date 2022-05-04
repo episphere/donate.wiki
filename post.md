@@ -30,12 +30,13 @@ With the result that reading the donnation was locked by the donor:
 JSON.parse(await dona.get("<donorToken>"))
 ```
 generates this error:
-...
-
+```javascript
+{error: 'reading blocked'}
+```
 
 ### Admin privilege
 
-In teh example above, read was locked by the donor (but not write, give it a try), which an admin can overrule: 
+In the example above, read was locked by the donor (but not write, give it a try), which an admin can overrule: 
 ```javascript
 JSON.parse(await dona.get("<adminToken>&doc=<donorToken>"))
 ```
@@ -50,4 +51,4 @@ JSON.parse(await dona.get("<donorToken>"))
 The same pattern applies to write, both blocking and support for admin privilege. Give it a try. This example is covered in the example webcast below
 
 ### Example
-...
+[![](https://img.youtube.com/vi/02Qo5BWJUGM/0.jpg)](https://youtu.be/02Qo5BWJUGM)
