@@ -24,10 +24,10 @@ If the ```<token>``` is for an administrator, ```.get``` will perform an admin h
 
 #### Admin privilege
 
-As will be detailed for ```.post``` (also detailed in teh manuscript, Table 1), a readWrite field in the data will control the ability of a donor to read and write the data submitted. Therefore, at times, a ```.get``` with admin privileges will be needed to unlock (or lock) the donated data. This is achieved with a particular syntax where the admin and the donor keys are provided:
+As will be detailed for ```.post``` (also detailed in teh manuscript, Table 1), a readWrite field in the data will control the ability of a donor to read and write the data submitted. Therefore, at times, a ```.get``` with admin privileges will be needed to unlock (or lock) the donated data. This is achieved with a particular syntax where the admin and the donor keys (as a doc parameter) are provided:
 
 ```javascript
-dona.get('')
+dona.get("<adminToken>&doc=<donorToken")
 ```
 
 ### Example
