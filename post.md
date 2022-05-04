@@ -23,9 +23,19 @@ y.readWrite.read=false
 ```
 and post it:
 ```javascript
-dona.post("<donorToken>",y)
+JSON.parse(await dona.post("<donorToken>",y))
 ```
-The result is that read was locked by the donor (but not write, give it a try), which only an admin can overrule: 
+With the result that reading the donnation was locked by the donor:
+```javascript
+JSON.parse(await dona.get("<donorToken>"))
+```
+generates this error:
+...
+
+
+### Admin privilege
+
+In teh example above, read was locked by the donor (but not write, give it a try), which an admin can overrule: 
 ```javascript
 JSON.parse(await dona.get("<adminToken>&doc=<donorToken>"))
 ```
@@ -37,9 +47,7 @@ and the record is now again available for reading by the donor:
 ```javascript
 JSON.parse(await dona.get("<donorToken>"))
 ```
-
-
-### Admin privilege
+The same pattern applies to write, both blocking and support for admin privilege. Give it a try. This example is covered in the example webcast below
 
 ### Example
 ...
