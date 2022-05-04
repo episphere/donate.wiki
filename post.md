@@ -21,6 +21,23 @@ let's now change read to ```false```
 ```javascript
 y.readWrite.read=false
 ```
+and post it:
+```javascript
+dona.post("<donorToken>",y)
+```
+The result is that read was locked by the donor (but not write, give it a try), which only an admin can overrule: 
+```javascript
+JSON.parse(await dona.get("<adminToken>&doc=<donorToken>"))
+```
+The admin can also use the same syntax to unlock the read with a priviledged ```.post```,
+```javascript
+JSON.parse(await dona.post("<adminToken>&doc=<donorToken>",x))
+```
+and the record is now again available for reading by the donor:
+```javascript
+JSON.parse(await dona.get("<donorToken>"))
+```
+
 
 ### Admin privilege
 
