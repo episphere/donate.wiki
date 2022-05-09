@@ -5,7 +5,7 @@ To post JSON data into ```./data/<token>.json```
 dona.post("<token>",{helloAt:Date()})
 ```
 ### readWrite
-If the json data includes a ```.readWrite``` filed, you can use it to set a sub-field read or write to true or false. So the user has a measure of control about the nature of the donation. For example, a write:false will freeze the data, and read:false hides it. Admins can still overrule these settings by changing the corresponding values in the data, i.e. admin tokens can repost the data structure with the new values as ```doc=<token>```.
+If the json data includes a ```.readWrite``` filed, you can use it to set a sub-field read or write to true or false. So the user has a measure of control about the nature of the donation. For example, a ```write:false``` will freeze the data, and ```read:false``` hides it. Admins can still overrule these settings by changing the corresponding values in the data, i.e. admin tokens can repost the data structure with the new values as ```doc=<token>```.
 
 Let's donate data with explicit read and write parameters (by default both are ```true```)
 
@@ -48,7 +48,7 @@ and the record is now again available for reading by the donor:
 ```javascript
 JSON.parse(await dona.get("<donorToken>"))
 ```
-The same pattern applies to write, both blocking and support for admin privilege. Give it a try. This example is covered in the example webcast below
+The same pattern applies to *write*, both blocking and support for admin privilege. Give it a try. This example is covered in the example webcast below
 
 ### Example
 [![](https://img.youtube.com/vi/02Qo5BWJUGM/0.jpg)](https://youtu.be/02Qo5BWJUGM)
