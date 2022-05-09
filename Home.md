@@ -14,7 +14,7 @@ The SDK methods are coded in [methods.js](https://github.com/episphere/donate/bl
 export {get,post,makeTokens,getParms,newToken,setUrl,setOauth,getOauth}
 ```
 
-Three of them, ```getParms```, ```setUrl``` and ```makeTokens``` are client-side utilities, while the remainder 5 methods, **```get```, ```post``` ,```newToken``` , ```setOauth```,** and **```getOauth```** mediate calls to the API service. This documentation, and specifically the **[Tutorial](https://github.com/episphere/donate/wiki/Tutorial)**, describe how the SDK defined by those 5 methods operates epiDonate deployments. 
+Three of them, ```getParms```, ```setUrl``` and ```makeTokens``` are client-side utilities, while the remainder 5 methods, **```get```, ```post``` ,```newToken``` , ```setOauth```,** and **```getOauth```** mediate calls to the API service. Each method mediates a single API call, which can be inspected in the [network tab](https://developer.chrome.com/docs/devtools/network) of the Web browser developer tools. This documentation, and specifically the **[Tutorial](https://github.com/episphere/donate/wiki/Tutorial)**, describe how the SDK defined by those 5 methods operates epiDonate deployments. 
 
 In the reference implementation, these methods are imported by the standard script tag loading mechanism by [donation.js](https://github.com/episphere/donate/blob/main/donation.js) which automatically assigns them to a ```dona``` SDK object. This way developers have the choice of making the most of ES6 modules and the control of the SDK object name, or the convenience of straightforward script tag loading into their own web application.
 
