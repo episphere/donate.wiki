@@ -9,4 +9,4 @@ dona.newToken('<admin token>',{n:'<number of new tokens>',L:'<length of each tok
 ```
 ## Example
 
-[![](https://img.youtube.com/vi/02Qo5BWJUGM/0.jpg)](https://youtu.be/02Qo5BWJUGM)
+[![](https://img.youtube.com/vi/i9d7rjJ9dsQ/0.jpg)](https://youtu.be/i9d7rjJ9dsQ)
