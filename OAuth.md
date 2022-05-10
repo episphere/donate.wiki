@@ -7,4 +7,4 @@ Two methods, ```.setAuth``` and ```.getAuth```, associate and manage a link betw
 
 ### getAuth
 
-### example
+## example
