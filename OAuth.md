@@ -5,7 +5,7 @@ Two methods, ```.setAuth``` and ```.getAuth```, associate and manage a link betw
 
 ### setAuth
 
-Setting a connection between an authenticated id and a token requires the generation of a temporary bearer token by an OAuth2 service, such as Google's
+Setting a connection between an authenticated id and a token requires the generation of a temporary bearer token by an [OAuth2 service](https://developers.google.com/identity/protocols/oauth2), such as Google's. This is the same mechanism Google uses to mediate access to [its own APIs](https://developers.google.com/oauthplayground/).
 
 ![](https://episphere.github.io/donate/oauthSnapshot.png)
 
