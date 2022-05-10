@@ -7,7 +7,7 @@ Two methods, ```.setAuth``` and ```.getAuth```, associate and manage a link betw
 
 Setting a connection between an authenticated id and a token requires the generation of a temporary bearer token by an [OAuth2 service](https://developers.google.com/identity/protocols/oauth2), such as Google's. This is the same mechanism Google uses to mediate access to [its own APIs](https://developers.google.com/oauthplayground/). Since most institutional user ids have their internal Single Sign On (SSO) mapped to Google's authentication, you will be able to use the illustrative application below with a far wider range of identities than those associated with Gmail accounts. The configuration of the service includes restricting the domain allowed to initiate the oauth2 process, so, to illustrate the process, such an authentication application was set for the episphere domain at <a href="https://episphere.github.io/oauth" target="_blank">episphere.github.io/oauth</a>:
 
-![](https://episphere.github.io/donate/oauthStart.png)
+![](https://episphere.github.io/donate/oauthStart.png width="200")
 
 The essence of the OAuth2 process is fairly simple, and can be implemented in [less than a dozen lines of code](https://github.com/episphere/oauth/blob/main/oauth.js). After clicking on the ```Start``` button and going through the authentication process, the authenticated user id is associated with a temporary bearer token:
 
