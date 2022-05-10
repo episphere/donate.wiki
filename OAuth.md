@@ -13,11 +13,13 @@ The essence of the OAuth2 process is fairly simple, and can be implemented in [l
 
 ![](https://episphere.github.io/donate/oauthSnapshot.png)
 
-That bearer token can now be used to set an association between the public user id and a new donate token:
+That bearer token can now be retrieved (click the Copy button to copy it to clipboard) and used to set an association between the public user id and a new donate token:
 
 ```javascript
-dona.setOauth()
+dona.setOauth("<bearer token>")
 ```
+
+As the webcast example below will illustrate, this simple command will verify the user id associated with the bearer token, and the result will be commited to a new file in the ```./oauth``` directory, named ```<user id>.json```.
 
 ### getAuth
 
