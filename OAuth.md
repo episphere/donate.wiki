@@ -1,5 +1,5 @@
 ## Purpose
-Two methods, ```.setAuth``` and ```.getAuth```, associate and manage a link between a user's Oauth's credentials and the tokens that mediate them. When the auth is set, the corresponding token is also reset, by renaming existing json data files, and by replacing the corresponding token in ```./data/tokens.txt```. The rationale for this behavior is that the new keys will not be known to anyone apart from the donor with a valid OAuth2 bearer token. This connection is managed by  a new set of files in the ```./oauth``` directory. This will become clearer by going through the process of setting and getting the connection between oauth validated user ids and donor tokens.
+Two methods, ```.setAuth``` and ```.getAuth```, associate and manage a link between a user's Oauth's credentials and the tokens that mediate them. When the auth is set, the corresponding token is also reset, by renaming existing json data files, and by replacing the corresponding token in ```./data/tokens.txt```. The rationale for this mechanism is that the new token is only immediately available to the donor able to generate a valid OAuth2 bearer token. This connection is managed by a new set of files in the ```./oauth``` directory. This will become clearer by going through the process of setting and getting tokens for oauth validated ids.
 
 ## Syntax
 
@@ -19,8 +19,10 @@ That bearer token can now be retrieved (click the Copy button to copy it to clip
 dona.setOauth("<bearer token>")
 ```
 
-As the webcast example below will illustrate, this simple command will verify the user id associated with the bearer token, and the result will be commited to a new file in the ```./oauth``` directory, named ```<user id>.json```.
+As the webcast example below will illustrate, this simple command will verify the user id associated with the bearer token, and the result will be committed to a new file in the ```./oauth``` directory, named ```<user id>.json```.
 
 ### getAuth
+
+
 
 ## example
