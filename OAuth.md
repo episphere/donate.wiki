@@ -5,6 +5,10 @@ Two methods, ```.setAuth``` and ```.getAuth```, associate and manage a link betw
 
 ### setAuth
 
+Setting a connection between an authenticated id and a token requires the generation of a temporary bearer token by an OAuth2 service, such as Google's
+
+![](https://episphere.github.io/donate/oauthSnapshot.png)
+
 ### getAuth
 
 ## example
