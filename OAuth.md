@@ -26,7 +26,7 @@ As the webcast example below will illustrate, this simple command will verify th
 Once the link between a Google user ID is established, the corresponding token can be retrieved simply by logging into your project's OAuth2 Application, to generate a valid bearer token.
 
 ```javascript
-dona.setOauth("<bearer token>")
+dona.getOauth("<bearer token>")
 ```
 
 ## example
