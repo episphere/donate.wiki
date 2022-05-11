@@ -16,13 +16,19 @@ The essence of the OAuth2 process is fairly simple, and can be implemented in [l
 That bearer token can now be retrieved (click the Copy button to copy it to clipboard) and used to set an association between the public user id and a new donate token:
 
 ```javascript
-dona.setOauth("<bearer token>")
+dona.setOauth("<token>","<bearer token>","<optional new token>")
 ```
 
 As the webcast example below will illustrate, this simple command will verify the user id associated with the bearer token, and the result will be committed to a new file in the ```./oauth``` directory, named ```<user id>.json```.
 
 ### getAuth
 
+Once the link between a Google user ID is established, the corresponding token can be retrieved simply by logging into your project's OAuth2 Application, to generate a valid bearer token.
 
+```javascript
+dona.setOauth("<bearer token>")
+```
 
 ## example
+
+[![](https://img.youtube.com/vi/ojKQmVPIN6c/0.jpg)](https://youtu.be/ojKQmVPIN6c)
