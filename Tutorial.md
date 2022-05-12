@@ -1,6 +1,9 @@
-Each SDK method has an entry in this documentation, with an example section at the end. This section includes a video recorded while setting and using epiDonate in a cloud environment. As a result, a comprehensive tutorial can be assembled by inspecting the documentation and screencasts in this order:
+Each SDK method has an entry in this [documentation](https://github.com/episphere/donate/wiki), with a [webcast examples](https://www.youtube.com/playlist?list=PLkL13FANCVB1APOiA8IQm18hKAstGpKNV) at the end. As a result, a comprehensive [video tutorial]() can be assembled by inspecting the documentation and screencasts in this order:
 
-1. [setUrl](https://github.com/episphere/donate/wiki/setUrl)
-2. [get](https://github.com/episphere/donate/wiki/get)
-3. [post](https://github.com/episphere/donate/wiki/post)
-4. ...
+1. [setUrl](https://github.com/episphere/donate/wiki/setUrl) - point SDK to an epiDonate deployment.
+2. [get](https://github.com/episphere/donate/wiki/get) - get donated data.
+3. [post](https://github.com/episphere/donate/wiki/post) - donate data
+4. [newToken](https://github.com/episphere/donate/wiki/newToken) - administrative creation of tokens
+5. [OAuth](https://github.com/episphere/donate/wiki/OAuth) - user-enabled login by association of OAuth service with token.
+6. Cloud and API composition ... upcoming ...
+
