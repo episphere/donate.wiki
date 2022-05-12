@@ -5,3 +5,7 @@ Data donors will almost invariably make their contributions via mobile devices o
 ### URL composition
 
 The modern Web browser comes with a complete suite of [DevTools](https://developer.chrome.com/docs/devtools/overview) which can be used to inspect the exact URL call being dereferenced by the use of each SDK method. For example, for each of the many examples used in the tutorial, opening the [network tab](https://developer.chrome.com/docs/devtools/network/), will allow the inspection of the underlying URL composition. The response to the same URL can be retrieved from your preferred analytical environment. The short video below will illustrate 
+
+### Example
+
+[![](https://img.youtube.com/vi/ojKQmVPIN6c/0.jpg)](https://youtu.be/ojKQmVPIN6c)
