@@ -8,4 +8,4 @@ As demonstrated in the webcast below, the modern Web browser comes with a comple
 
 ### Example
 
-[![](https://img.youtube.com/vi/ojKQmVPIN6c/0.jpg)](https://youtu.be/ojKQmVPIN6c)
+[![](https://img.youtube.com/vi/ZCSYL42tzgc/0.jpg)](https://youtu.be/ZCSYL42tzgc)
