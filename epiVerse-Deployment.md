@@ -46,8 +46,10 @@ The claim that d3 is an independent instance of deployment can be confirmed by c
 d3.serviceUrl
 ```
 
+### Example
+Webcast recording of how the [Web as a (governed) data (donation) space](https://www.morganclaypool.com/doi/abs/10.2200/S00334ED1V01Y201102WBE001) is enabled by epiSphere. Note also simplification in the serialization of the response by instance methods: "json" is the default instead of plain text
 
-
+[![](https://img.youtube.com/vi/ojKQmVPIN6c/0.jpg)](https://youtu.be/ojKQmVPIN6c)
 
 
 
