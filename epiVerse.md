@@ -33,7 +33,7 @@ import('https://episphere.github.io/donate/methods.js').then(mod=>{
 ``` 
 A direct inspection of [corresponding module code](https://github.com/episphere/donate/blob/main/methods.js#L80) will make this clear: the prototypal methods call the module methods.
 
-### Async simplest
+### Async is simplest
 
 The asynchronous module call will prove itself to lead to the simplest formulation:
 
