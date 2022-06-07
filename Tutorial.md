@@ -10,5 +10,5 @@ Each SDK method has an entry in this [documentation](https://github.com/epispher
 
 ### Cloud
 
-[Cloud](https://github.com/episphere/donate/wiki/Cloud) - how to deploy epiDonate as a serverless managed service, using *Repl.it* as the reference deployment.
+* [Testbed](https://github.com/episphere/donate/wiki/Cloud) - how to deploy epiDonate as a serverless managed service, using *Repl.it* as the reference deployment.
 
