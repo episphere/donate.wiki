@@ -7,5 +7,8 @@ Each SDK method has an entry in this [documentation](https://github.com/epispher
 5. [OAuth](https://github.com/episphere/donate/wiki/OAuth) - user-enabled login by association of OAuth service with token.
 6. [API](https://github.com/episphere/donate/wiki/API) - composing API calls from your favorite language and analytical environment.
 7. [epiSPhere](https://github.com/episphere/donate/wiki/epiVerse) - the grand finale: instantiating connections to multiple epiDonate backends, the *epiVerse scenario*.
-8. [Cloud](https://github.com/episphere/donate/wiki/Cloud) - how to deploy epiDonate as a serverless managed service.
+
+### Cloud
+
+[Cloud](https://github.com/episphere/donate/wiki/Cloud) - how to deploy epiDonate as a serverless managed service, using *Repl.it* as the reference deployment.
 
