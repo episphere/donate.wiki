@@ -10,7 +10,7 @@ If the json data includes a ```.readWrite``` filed, you can use it to set a sub-
 Let's donate data with explicit read and write parameters (by default both are ```true```)
 
 ```javascript
-x = {someDate:[1,2,3,4,5],atDate:Date(),readWrite:{read:true,write:true}};
+x = {someData:[1,2,3,4,5],atDate:Date(),readWrite:{read:true,write:true}};
 dona.post("<donorToken>",x)
 ```
 so reading it back will be straight forward
