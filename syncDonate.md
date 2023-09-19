@@ -25,3 +25,5 @@ https://someDomain.io/?donateToken=yourToken&donateUrl=deploymentUrl&someAttribu
 
 ### Sync as get/post simplification
 
+At this point it may be useful to have a quick peak at the syncDonate ES6 module, [syncDonate.mjs](https://github.com/episphere/donate/blob/main/syncDonate.mjs).
+
