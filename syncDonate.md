@@ -1,3 +1,21 @@
 ### Purpose
 
-EpiDonate web services are configured to enable user-governed data platforms. A typical application will have users manage their contributions through Web Applications. This page will focus on the mechanism to authorize and operate data exchanges entirely as in-browser processes coded as (client-side) JavaScript.  
+EpiDonate web services are configured to enable user-governed data platforms. A typical application will have users manage their contributions through Web Applications. This page will focus on the mechanism to authorize and operate data exchanges entirely as in-browser processes coded as (client-side) JavaScript.
+
+### Application Assembly
+
+The Web Application, served from a URL, will pass parameters as attribute-value pairs either as search (preceded by a "?") or hash (preceded by "#") content. The distinction between the two is that changes in search will cause the application to reload, whereas hash content can be edited without triggering any execution. The application might then be served from a URL composed along this pattern:
+
+```
+https://someDomain.io/#donateToken=yourToken&donateUrl=deploymentUrl&someAttribute=someValue
+```
+
+### Parameter extraction
+From within the application, the synchronization library can be imported as
+```
+sync = (await import('https://episphere.github.io/donate/syncDonate.mjs')).sync
+``` 
+which will harvest the user credentials ```donateUrl``` and URL of the target epiDonate deployment ```donateUrl```.
+
+
+### User credentials
