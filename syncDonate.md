@@ -1,0 +1,1 @@
+A typical use epiDonate will use web applications 
