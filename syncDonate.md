@@ -25,5 +25,9 @@ https://someDomain.io/?donateToken=yourToken&donateUrl=deploymentUrl&someAttribu
 
 ### Sync as get/post simplification
 
-At this point it may be useful to have a quick peak at the syncDonate ES6 module, [syncDonate.mjs](https://github.com/episphere/donate/blob/main/syncDonate.mjs).
+At this point it may be useful to have a quick peak at the syncDonate ES6 module, [syncDonate.mjs](https://github.com/episphere/donate/blob/main/syncDonate.mjs). This small library manages the parameter-capturing process described above, and then operates [post](https://github.com/episphere/donate/wiki/post) and [get](https://github.com/episphere/donate/wiki/get) calls by. anew function, ```sync```, as follows:
+
+```
+sync() // retrieves current data at the parameterized location
+```
 
