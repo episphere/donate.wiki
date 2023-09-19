@@ -17,6 +17,11 @@ From within the application, the synchronization library can be imported as
 sync = (await import('https://episphere.github.io/donate/syncDonate.mjs')).sync
 ``` 
 which will harvest the user credentials ```donateUrl``` and URL of the target epiDonate deployment ```donateUrl```.
-If the two parameters were provided in the URL hash, they will be captured and removed from their original location in the URL. This is the recommended option, which will protect that information from "prying eyes". However, if the desired behavior is to keep the parameters visible, all it takes is to provide them as search, i.e. ```https://someDomain.io/?donateToken=yourToken&donateUrl=deploymentUrl&someAttribute=someValue``` (note ```?``` instead of ```#```).  
+If the two parameters were provided in the URL hash, they will be captured and removed from their original location in the URL. This is the recommended option, which will protect that information from "prying eyes". However, if the desired behavior is to keep the parameters visible, all it takes is to provide them as search, i.e. 
+```
+https://someDomain.io/?donateToken=yourToken&donateUrl=deploymentUrl&someAttribute=someValue
+```
+ (note ```?``` instead of ```#```).  
 
-### User credentials
+### Sync as get/post simplification
+
