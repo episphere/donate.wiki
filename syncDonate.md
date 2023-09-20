@@ -21,7 +21,7 @@ If the two parameters were provided in the URL hash, they will be captured and r
 ```
 https://someDomain.io/?donateToken=yourToken&donateUrl=deploymentUrl&someAttribute=someValue
 ```
- (note ```?``` instead of ```#```).  
+ (note above ```?``` indicating *location.search*, instead of ```#``` indicating *location.hash*).  
 
 ### Sync as get/post simplification
 
