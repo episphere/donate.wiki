@@ -25,9 +25,13 @@ https://someDomain.io/?donateToken=yourToken&donateUrl=deploymentUrl&someAttribu
 
 ## Sync as get/post simplification
 
-At this point it may be useful to have a quick peak at the syncDonate ES6 module, [syncDonate.mjs](https://github.com/episphere/donate/blob/main/syncDonate.mjs). This small library manages the parameter-capturing process described above, and then operates [post](https://github.com/episphere/donate/wiki/post) and [get](https://github.com/episphere/donate/wiki/get) calls by. anew function, ```sync```, as follows:
+At this point it may be useful to have a quick peak at the syncDonate ES6 module, [syncDonate.mjs](https://github.com/episphere/donate/blob/main/syncDonate.mjs). This small library manages the parameter-capturing process described above, and then operates [post](https://github.com/episphere/donate/wiki/post) and [get](https://github.com/episphere/donate/wiki/get) calls by. a new function, ```sync```. Sync with no input argument behaves as a get, whereas sync with new data as the input argument behaves as a get the old data followed by a post of the new data:
 
 ```
-sync() // retrieves current data at the parameterized location
+cuurentData = await sync() // retrieves current data at the deployment/token location
+```
+
+```
+oldData = await sync({new:data}) // 
 ```
 
