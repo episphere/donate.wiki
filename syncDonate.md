@@ -35,3 +35,10 @@ cuurentData = await sync() // retrieves current data at the deployment/token loc
 oldData = await sync({new:data}) // 
 ```
 
+## Example
+
+We'll use the example of a user filling a questionnaire to demonstrate the use of ```sync()```. The simplest workflow starts with sending the user the URL of the questionnaire application parameterized with the token string and a donate deployment URL as parameters. 
+```
+https://danielruss.github.io/AppUsingQuest/#donateToken=dQ41eCQntBsBvX8ZkUEbyMAauivU0RbE&donateUrl=https://donate.jonasalmeida.repl.co
+```
+The webcast video below records the process of serving the questionnaire and discusses the nuances of providing the parameters as search or post.
