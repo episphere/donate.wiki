@@ -1,4 +1,4 @@
-### Purpose
+## Purpose
 
 EpiDonate web services are configured to enable user-governed data platforms. A typical application will have users manage their contributions through Web Applications. This page will focus on the mechanism to authorize and operate data exchanges entirely as in-browser processes coded as (client-side) JavaScript.
 
@@ -23,7 +23,7 @@ https://someDomain.io/?donateToken=yourToken&donateUrl=deploymentUrl&someAttribu
 ```
  (note above ```?``` indicating *location.search*, instead of ```#``` indicating *location.hash*).  
 
-### Sync as get/post simplification
+## Sync as get/post simplification
 
 At this point it may be useful to have a quick peak at the syncDonate ES6 module, [syncDonate.mjs](https://github.com/episphere/donate/blob/main/syncDonate.mjs). This small library manages the parameter-capturing process described above, and then operates [post](https://github.com/episphere/donate/wiki/post) and [get](https://github.com/episphere/donate/wiki/get) calls by. anew function, ```sync```, as follows:
 
