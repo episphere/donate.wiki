@@ -13,14 +13,14 @@ dona.setUrl()
 ```
 This could, for example, be reset to https://epidonate.jonasalmeida.repl.co by doing
 ```javascript
-dona.setUrl("https://epidonate.jonasalmeida.repl.co")
+dona.setUrl("https://donate-1-jonasalmeida.replit.app")
 ```
 The URL of the epiDonate service can then be verified by using the same command without an input argument.
 
 ### Example
-There is a [public deployment of epiDonate](https://replit.com/@jonasalmeida/donate) that exposes all the files to public inspection, in order to make the inner workings of epidonate clear. Note further below YouTube video recorded while deploying that public instance of epiDonate in a Cloud environment. Let's give it a try
+There is a [public deployment of epiDonate](https://replit.com/@jonasalmeida/donate-1) that exposes all the files to public inspection, in order to make the inner workings of epidonate clear. Note further below YouTube video recorded while deploying that public instance of epiDonate in a Cloud environment. Let's give it a try
 ```javascript
- dona.setUrl("https://donate.jonasalmeida.repl.co")
+ dona.setUrl("https://donate-1-jonasalmeida.replit.app")
 ```
 
 [![](https://img.youtube.com/vi/5qd_yFpTkHc/0.jpg)](https://youtu.be/5qd_yFpTkHc)
