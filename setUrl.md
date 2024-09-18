@@ -11,7 +11,7 @@ By default, serviceUrl is set for a local service at http://localhost:3000, as c
 ```javascript
 dona.setUrl()
 ```
-This could, for example, be reset to https://epidonate.jonasalmeida.repl.co by doing
+This could, for example, be reset to https://donate-1-jonasalmeida.replit.app by doing
 ```javascript
 dona.setUrl("https://donate-1-jonasalmeida.replit.app")
 ```
